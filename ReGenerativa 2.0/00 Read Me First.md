@@ -4,13 +4,11 @@ type: overview
 status: draft
 maturity: draft
 priority: high
-created: '2026-08-30'
-updated: '2026-09-02'
+created: 2026-08-30
+updated: 2026-09-07
 operator: RV
 edit_log:
-  - '2026-09-02 RV/Claude: resources = places and assets; renamed agreements 03 and 05 and the Resource Sheet'
-  - '2026-08-30 RV/Claude: change table: invoicing path'
-  - '2026-08-30 RV/Claude: ReGenerativa 2.0 first draft - the legal stack rewritten to its essence'
+  - '2026-09-07 RV/Claude: groups row: slice goes straight to the network'
 tags:
   - ReGenerativa
   - regenerativa-2
@@ -27,13 +25,14 @@ ReGenerativa is a network of places (a farm, a house, a workshop, a piece of lan
 
 The legal stack exists so that this can happen at many places, with many things and many people, fairly, without anyone being able to extract or enclose what was shared.
 
-## Three ideas
+## Four ideas
 
 Everything in the stack follows from these:
 
 1. **A resource is lent, a person joins, someone cares for it.** Three roles: Owner, Member, Steward.
-2. **Every activity that earns money runs one shape.** A slice goes to the network (and to the borrowed resources it used), costs are covered first, the people who care for the resource direct what is left, and lasting surplus rises to one shared pool that catches anyone who falls genuinely short.
+2. **Every activity that earns money runs one shape.** A slice goes to the network and to the borrowed resources; costs come first, then the resource's living systems; its stewards direct the rest; surplus rises, level by level, to one shared pool that catches anyone who falls genuinely short.
 3. **What you give is remembered and lowers your price. It never buys a vote.**
+4. **Holons nest.** A resource sits in a group, a group in the network. Each level runs the same shape and has a circle where the level below speaks. No rule changes without the circle's consent.
 
 ## The eight files
 
@@ -59,10 +58,14 @@ The agreements are short because they point to the Rulebook instead of repeating
 | NRC and ARC, two contributions with override rules | **The slice**: one share to the network, one to the borrowed resources | Same principle, half the text, no negotiation per activity. |
 | Asset (general) and Hub (place), two terms with an interpretation clause | **Resource = place or asset.** One word for what is lent, one lending agreement, one steward agreement, one sheet; rules that only fit a place say so | Both kinds get a steward and run the same shape, without a second set of documents. |
 | Band of tolerance, backstop, ceiling multiplier, reserve target, value-system menu, settlement curves | **One numbers table** | The figures stay tunable by Board resolution. The machinery around them is not needed until a place has run for a year. |
-| Clusters, federation across entities, affiliated entities, Custodial Council, Emergence annex | **One paragraph each** in the Rulebook | Architecture ahead of reality. Written when needed. |
+| Clusters, federation across entities, affiliated entities, Custodial Council, Emergence annex | **Groups** are a paragraph in the Rulebook but a real holon: own envelope, own circle, same shape; surplus rises level by level, the slice goes straight to the network. Federation and emergence stay one paragraph each | Nesting is what makes the system holonic rather than hub-and-spoke. The rest is architecture ahead of reality, written when needed. |
+| Circle of Stewards, advisory; Board alone amends the Regulation | **Circles at every level**, with consent over rule changes, large pool allocations and admissions; the Assembly ratifies every change | Commoners make the rules they live under. The Board keeps its legal role under the Statute. |
+| GT-2.7 regenerative balance; targets in annexes | **A regeneration line in the shape**, before saving and free spending, sized by the resource's own plan | The "more alive" promise gets a budget. The seasonal review stays by pointer to the Framework. |
 | Partnership invoiced through a partner's Vehicle Entity | **Association invoices by default**; a partner's company may invoice and pay the slices as a service fee, if the Activity Sheet says so | Same money, one default path. |
+| Agreement 1 clause 6.3A: right of first refusal, purchase option, valuation net of network-funded improvements | **Kept, in Rulebook 2.4**, with the financing paths named: bare ownership with usufruct, destination bond, instalments, an acquisition line in the pool, loans | The path from private property to commons is the storyline. It needs machinery, not a sentence. |
+| Steward Onboarding annex; Membership clause 4.6, shared responsibility for assets | **Open call and proposal for every stewardship** (Rulebook 2.2A); a month's uncovered costs shared among that month's users, skewed by contribution, before the network carries them (4.4) | The original design: members who use an asset carry it, weighted by what they give, and stewards are chosen by what they propose. |
 | 22 annexes | **3 sheets** | Everything else was template or procedure. |
-| General Terms, Internal Regulation, Operational Procedures, parameter register (19k words) | **One Rulebook (~3k words)** | One home for every rule. |
+| General Terms, Internal Regulation, Operational Procedures, parameter register (19k words) | **One Rulebook (~5k words)** | One home for every rule. |
 | Introduction, Overview, Cheatsheet, FAQ, Fund in Plain Language, two Covenants, Passport doc, Participant Charter (19k words) | **One Charter** | 2.0 is written to be read directly. |
 | Regenerative Impact Framework, Safeguarding Policy | **Kept as they are**, by pointer | They are policies, not the stack. |
 

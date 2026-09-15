@@ -5,9 +5,10 @@ status: draft
 maturity: draft
 priority: high
 created: '2026-08-30'
-updated: '2026-09-02'
+updated: '2026-09-07'
 operator: RV
 edit_log:
+  - '2026-09-07 RV/Claude: surplus rises (4.2 step 6) instead of going straight to the pool'
   - '2026-09-02 RV/Claude: place to resource (place or asset); resource slice'
   - '2026-08-30 RV/Claude: first draft, merges Agreement 4 Mentorship, Agreement 6 Partnership and Agreement 7 Intrapreneurship'
 tags:
@@ -30,7 +31,7 @@ You run the activity on the Sheet under the Association's roof: the Association 
 
 Every euro the activity earns follows the shape (Rulebook 4.2): the network slice, and the resource slice if lent resources (a place, an asset, or both) were used; then the activity's own costs (food, materials, logistics, payment charges); then what remains. The Sheet says how what remains is used:
 
-- **For a course or retreat:** the teacher's agreed share (fixed fee, revenue share, or hybrid) is paid within 30 days of completion; the rest is the activity's free money under Rulebook 4.2, up to the ceiling, then the pool. Places on the course are priced in up to three bands: full price, member price, and a **cost-only band** for those who have contributed most, where the teacher's labour is the gift. Cost-only places carry no slice.
+- **For a course or retreat:** the teacher's agreed share (fixed fee, revenue share, or hybrid) is paid within 30 days of completion; the rest is the activity's free money under Rulebook 4.2, up to the ceiling, then it rises. Places on the course are priced in up to three bands: full price, member price, and a **cost-only band** for those who have contributed most, where the teacher's labour is the gift. Cost-only places carry no slice.
 - **For a project or a venture:** the people who did the work share what remains in proportion to their recorded, validated contributions to the activity, recomputed as the work goes on, paid within 30 days of receipt and reconciliation. The Sheet may reserve, in advance, a fixed share for coordination and care of the collaboration. Each person documents their own income (Rulebook 4.5).
 
 Nothing in this agreement is a distribution of the Association's surplus: what you receive is payment for services you delivered, documented under Italian fiscal rules, the Association acting as withholding agent where required.
