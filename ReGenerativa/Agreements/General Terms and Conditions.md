@@ -1,10 +1,10 @@
 ---
 title: General Terms and Conditions
 type: general-terms
-version: '3.37'
+version: '3.38'
 status: active
 created: '2026-03-17'
-updated: '2026-08-28'
+updated: '2026-08-30'
 tags:
   - general-terms
   - ReGenerativa
@@ -116,6 +116,8 @@ The form of a Support Arrangement, and the legal and fiscal characterisation of 
 **GT-3A.1** Every participant holds a **Network Passport** — a single, portable, cumulative record of their validated contributions across all roles, all hubs, and the full duration of their relationship with the network. It lives in the Contribution Ledger and belongs to the person, not to any hub, agreement, or role.
 
 **GT-3A.2** The Passport accumulates continuously. It does not reset when a role ends, a hub changes, or a period of inactivity occurs. There are no tiers, levels, or named ranks — it is a single, continuous record.
+
+**GT-3A.2A - Use contributes to cost.** Access to a network resource - a hub stay, a programme place, the use of an Asset - is never free by default. Whoever stays, eats, works, or learns there contributes to the resource's cost-coverage (GT-4.4(b)), in money, in work, or in both, on the terms the resource's Steward publishes in the Hub DNA or Programme Annex. The Access Rule (GT-3A.3) determines how far that contribution slides toward free for a given participant; the access floor (GT-3A.8) guarantees that inability to pay in money is never, alone, a ground to turn a Member away where capacity exists. Contribution in work is recorded in the Contribution Ledger (GT-3) like any other.
 
 **GT-3A.3 The Access Rule.** Access to the network's shared resources — programmes, hub stays, priority booking, and other contribution-dependent benefits — is allocated and priced on a sliding scale from full price down to free, weighing **standing contribution as one signal among several**: alongside it, need, mission fit, and rotation, so that access serves the network's purpose rather than compounding advantage. The more a participant has contributed, the stronger that signal — but no recorded measure of itself entitles anyone to a price or a place. This is a genuine, reviewable benefit, not a mere expectation. The Association, and those who hold network resources on its behalf, shall apply the rule in good faith, consistently, and without unfair discrimination; there is no fixed perk schedule and no conversion rate between contribution and price, and each steward, mentor, or hub determines, for the resource they hold, how many places are free and how price slides, exercising that discretion within the standard set by this clause. A **free or below-cost place is a discretionary decision** of the resource's steward, recorded with its reason (need, mission fit, rotation, or standing contribution), never a level a score reaches of itself. Review of how the rule was applied to a participant lies under GT-7.2.
 
