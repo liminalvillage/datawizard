@@ -1,0 +1,7 @@
+[mcp_servers.mcpvault]
+command = "npx"
+args = [
+    "-y",
+    "@bitbonsai/mcpvault@latest",
+    "/Users/robertovalenti/Projects/datawizard",
+]
