@@ -1,21 +1,14 @@
 ---
 title: 07 Sheets
 type: template
-status: draft
-maturity: draft
+status: proposed
+maturity: polished
 priority: medium
 created: '2026-08-30'
-updated: '2026-09-07'
+updated: 2026-11-28
 operator: RV
 edit_log:
-  - '2026-09-07 RV/Claude: simplification pass: pointers instead of restated rules'
-  - '2026-09-07 RV/Claude: Resource Sheet doubles as the stewardship proposal; cost-sharing rule line'
-  - '2026-09-07 RV/Claude: Resource Sheet gains the regeneration plan and line, the group and the delegate'
-  - '2026-09-03 RV/Claude: Resource Sheet gains "Its path to the commons" (standing option, valuation, other paths, network-funded improvements list)'
-  - '2026-09-02 RV/Claude: Place Sheet becomes Resource Sheet (place or asset); Activity Sheet lists resources used and the slice split'
-  - '2026-08-30 RV/Claude: Activity Sheet: who invoices, register-of-needs entry'
-  - '2026-08-30 RV/Claude: first draft, replaces the 22 annexes of 1.0 with three sheets'
-  - '2026-08-30 RV/Claude: Place Sheet gains the stay-contribution line'
+  - '2026-11-28 RV/Claude: prepared for adoption: the text stands on its own and draft markers are removed; the drafting history from 2026-08-30 to 2026-11-28 is kept in _Drafts - ReGenerativa/ReGenerativa 2.0 - drafting history'
 tags:
   - ReGenerativa
   - regenerativa-2
@@ -24,29 +17,71 @@ tags:
 
 # Sheets
 
-*The three fill-in documents of ReGenerativa 2.0. Each is attached to the agreement it serves and may be updated by the people who signed it, in writing, without re-signing the agreement. Everything not on a sheet is in the [[02 Rulebook]].*
+*The four fill-in documents of ReGenerativa 2.0. Each is attached to the agreement it serves and may be updated by the people who signed it, in writing, without re-signing the agreement. Everything not on a sheet is in the [[02 Rulebook]].*
 
 ---
 
 ## Resource Sheet
 
-*Attached to [[03 Agreement - Lending a Resource]] and to each [[05 Agreement - Caring for a Resource]] for the resource. One sheet serves both a place and an asset; skip what does not apply. Half a page to a page. Written by the owner and the first steward together, or by an applicant as their proposal (Rulebook 2.2A).*
+*Attached to [[03 Agreement - Lending a Resource]] and to each [[05 Agreement - Caring for a Resource]] for the resource. One sheet for a place, an asset or a group (Rulebook 2.8). Written by the owner and the first steward together, or by an applicant as their proposal (Rulebook 2.5). A single resource fits on a page; a hub or group, which carries what holds for everything in it, runs to a few. Skip what does not apply.*
 
-**The resource.** Name; whether it is a place or an asset; its address, or where it is kept; what it is (for a place: house, land, workshop; for an asset: vehicle, tool, equipment); what it includes and what it does not; its condition on the day it is lent; and how the network gets in or takes it out (keys, access, hours, booking).
+**Three layers, each written once.**
 
-**What it is for.** The purposes the resource may serve, and any it may not. For a place: who may stay, and any conditions the owner sets (for example a stricter share of members in residence than Rulebook 2.3, or a person excluded, with reasons). For an asset: who may operate it, and any licence or training required.
+1. **The network.** What holds for every resource is in the [[02 Rulebook]]: the loan, the shape of money, how members contribute and are welcomed, stays, safety, leaving. It is never repeated on a sheet.
+2. **The hub or group.** What holds for everything at one place (its culture, its shared spaces, its rhythm, its house rules) is on the sheet of that hub or group.
+3. **This resource.** Only what is particular to it goes here. A line left blank means the layer above applies.
 
-**Its rhythm.** For a place: the cycle that counts as residence (a month unless stated; a season if the place lives by seasons); when it rests; what the seasons ask of it. For an asset: when it is serviced, and when it rests.
+### A. The owner's word
 
-**Caring for it.** The five things that keep it sound (for a house: roof and water, heating, waste, fire safety, cleaning between stays; for land: water, soil, fences, fire, animals; for a vehicle or tool: servicing, storage, insurance and licences, safe operation, cleaning between uses). Who to call. What the owner keeps for themselves (structural works, major overhauls) and what the network carries.
+*Written by the owner. It is what every steward and every user of the resource is held to.*
 
-**Its two promises.** In a few lines, what "more alive" means for this resource. For a place: the state of its soil, water, buildings, people and culture today, and what the stewards intend to improve first. For an asset: what good care and wide use mean for it, and who it should reach. Then the **regeneration plan**: the first things to make more alive, and the monthly amount the regeneration line sets aside for them (Rulebook 4.2). Reviewed each season against the [[Regenerative Impact Framework]].
+1. **What it is.** Name; place or asset; where it is or is kept; what is included and what is not; its condition on the day it is lent, with photographs.
+2. **Why it is lent.** In the owner's own words: what it is for, whom it should serve, and what it must never be used for.
+3. **What matters here.** The values the owner wants kept, and what they expect of the people who use it and care for it.
+4. **The owner's rules.** Special conditions, few and concrete: for example no smoking, no pets, a quiet hour, a licence or training needed, a person excluded with reasons (reviewable under Rulebook 9).
+5. **The loan.** Fixed term or open (Rulebook 2.1); the date it starts; its registration; its calendar and any owner time (Rulebook 2.3); what the owner keeps for themselves (structural works, major overhauls).
+6. **Toward the commons.** Whether the owner grants the standing purchase option, with its price or method; any other path (Rulebook 2.7).
 
-**Its money.** The resource's monthly costs target (what it takes to keep it running); what a stay (for a place) or a use (for an asset) contributes to those costs, in money or in work, and how it slides with contribution (Rulebook 5.3, 5.4); how a month's uncovered costs are shared, where not as Rulebook 4.4 says; its regeneration line (see the plan above); its reserve target (replacement cost, or zero); whether the owner allows the reserve to co-fund structural works or major overhauls and on what repayment terms; how co-stewards split their say over free spending (equal unless stated).
+### B. The steward's brief
 
-**Its path to the commons.** Whether the owner grants the standing purchase option (Rulebook 2.4c); the price or valuation method; any bare-ownership, destination-bond or instalment arrangement (Rulebook 2.4d); and the running list of improvements the network has funded, with dates and amounts (Rulebook 2.4c).
+*Read on taking up the mandate. The steward keeps the resource to the owner's word above, and does these five things.*
 
-**Its stewards.** Names; the decision method they use; which group the resource sits in, if any (Rulebook 2.5); who is its delegate to the circle (Rulebook 6.3); who is the contact for the Board.
+7. **Keep it sound.** The five things that keep it sound (for a house: roof and water, heating, waste, fire safety, cleaning between stays; for a vehicle or tool: servicing, storage, insurance and licences, safe operation, cleaning between uses); who to call; what the network carries.
+8. **Keep its rhythm.** For a place: the cycle that counts as residence, when it rests, what the seasons ask, its gatherings and fairs (Rulebook 4.9). For an asset: when it is serviced and when it rests.
+9. **Make it more alive.** Its state today in a few lines, and the regeneration plan: the first things to renew, in order (Rulebook 4.2).
+10. **Keep it legal.** Its **Legal checks**: for a place, its accommodation status with number and CIN, and the date of the last fire-safety check; for any resource, its insurance and licences with renewal dates ([[08 Compliance]]).
+11. **Keep its numbers.** Monthly costs target, and the part of it only money can pay (Rulebook 5.3); monthly renewal line; reserve target; whether the reserve may co-fund the owner's works; capacity. Where blank, Rulebook section 11 applies.
+
+**How it is decided.** The decision method; the group it sits in, or the holons it contains (Rulebook 2.8, 6.1); its delegate to the circle (Rulebook 6.3).
+
+### C. Using it
+
+*What a member reads before using the resource.*
+
+12. **Who may use it, and how.** Who may stay or operate it; how it is booked; keys or access.
+13. **What a use takes.** The uses that add almost nothing and are free; the uses that consume something real, and what each contributes toward the declared costs, with the cost basis (Rulebook 2.9, 5.3); for a place with an accommodation status, its rates for paying guests (Rulebook 5.4(e)).
+14. **Staying here.** For a place that hosts stays: what an ordinary stay shares; for volunteer stays, the guide to the hours of shared daily life and the longest stay (within Rulebook section 11), what a day looks like, what is provided, what is learned, and what a stay never does here (Rulebook 5.4).
+15. **How it reads the record.** Which kinds of contribution weigh most here; how far it opens to a member new to it; how a place is shared when more people ask than there are places (Rulebook 5.2, 5.5). Where silent, all contributions count alike. This reading binds no other resource.
+
+### D. The ledgers
+
+*Kept current by the steward. Lines are added and closed, never erased, so the sheet shows who held the resource, and when.*
+
+16. **Stewardship ledger.** Each steward signs their line on taking up the mandate, having read parts A and B, and closes it at handover (Rulebook 2.5, 8.2). The first open line is the contact for the Board and, for a place, its host and safeguarding lead (Rulebook 2.4, 6.6; [[08 Compliance]] section 9), unless the Role column says otherwise.
+
+| Steward | Role | From | To | Appointed by | Signed | Handover (envelope, keys, records) |
+|---|---|---|---|---|---|---|
+| | | | | | | |
+
+17. **Improvements list.** Every improvement the network has funded (Rulebook 2.2), with the owner's signature on its schedule on an open loan.
+
+| Date | Improvement | Amount | Funded from | Written down over |
+|---|---|---|---|---|
+| | | | | |
+
+*Parts A to C are updated in writing by the owner and the stewards together, without re-signing the agreement.*
+
+Owner ______________________ Date ________
 
 ---
 
@@ -54,7 +89,7 @@ tags:
 
 *Attached to [[06 Agreement - Running an Activity]]. Half a page.*
 
-**The activity.** Name; which kind (course or retreat / project for a client / venture); what it does and for whom; which need in the network it answers, with its entry in the register of needs (Rulebook 6.4).
+**The activity.** Name; which kind (course or retreat / project for a client / venture); what it does and for whom; which need in the network it answers (Rulebook 6.4).
 
 **The people.** The activity stewards; the decision method; who is the contact for the Board.
 
@@ -62,9 +97,29 @@ tags:
 
 **Who invoices.** The Association (default), or a named partner's company, which then pays the slices to the Association as a service fee (Rulebook 4.5).
 
-**The money.** For a course: the three price bands, the number of cost-only places, and the teacher's share (fixed fee / revenue share / hybrid); the minimum number of paying places below which it is rescheduled. For a project or venture: how contributions are recorded and validated, any fixed share reserved for coordination and care, the phase (first phase: network as the only market; then the share of capacity that may serve outside), and any agreed running costs.
+**The money.** For a course: the public price, the member contribution with its cost basis, and the teacher's pay (a fee, a stated share of net earnings, or both); the minimum number of paying places below which it is rescheduled. For a project or venture: the fee or the share of net earnings that pays for the work (Rulebook 4.5); how contributions are recorded and validated, and by what lights they are weighed when that pay is divided (hours, difficulty, responsibility, or another declared mix; equal where silent; Rulebook 5.2), any fixed share within it reserved for coordination and care. For an activity with standing costs: its monthly costs target, which sets its ceiling; where blank, the ceiling is the floor in Rulebook section 11.
 
 **The dates.** When it runs, and when it ends or is reviewed.
+
+---
+
+## Edge Sheet
+
+*Between the Association and an organisation that keeps its own legal form and its own inner rules: a company, a cooperative, a village, a public body, a collective, an informal group (Rulebook 3.9). Signed for the Association by the President after admission (Rulebook 6.4). Half a page. Nothing on it asks how the other side is run inside.*
+
+**The two sides.** Who they are; the named person responsible on each side; how each side is reached.
+
+**What each side offers.** Resources, access, work, knowledge, money, or a market, in plain words, with any limits (how much, when, for whom). For a resource offered to the network, the same picture of what it takes as a Resource Sheet asks (Rulebook 2.9).
+
+**What each side expects.** What is asked in return, if anything; in what form (money, work, access, nothing); and when. Where nothing is expected, it says so, so that a gift is never recast as a debt later (Rulebook 5.1).
+
+**How contributions are recorded.** Who confirms, on each side, what a person did across the edge, so that it enters the member's record (Rulebook 5.1); and that each side reads that record by its own lights (Rulebook 5.2).
+
+**Money.** Whether any money crosses the edge, in which direction, and how: as an activity under Rulebook section 4, as a gift (4.8), or as a purchase at a price. Whatever enters the Association's account follows the shape; whatever stays on the other side follows the other side's rules.
+
+**Ending.** The notice for either side (Rulebook section 11 unless stated); what is finished or handed on within it; and what each side takes back.
+
+**Common terms.** Rulebook sections 9 and 13 apply to this Sheet (law, disputes, data, integrity).
 
 ---
 
@@ -78,4 +133,4 @@ Tell us who you are and what brought you here. Tell us what you would love to br
 
 ---
 
-*Sheets of ReGenerativa 2.0, draft 2026-08-30.*
+*Sheets of ReGenerativa 2.0.*
